@@ -2,6 +2,9 @@
 
 `grep -nR hybris_dlsym\(handle,\ \"_ . | awk -F '"' '{print $2}'`
 
+betteR?
+`grep -nR \"_Z |  awk -F '"' '{print $2}' > ../required_exports.txt`
+
 ( run command in the mcpelauncher-linux source directory )
 
 ### List all exports provided by current version of minecraftpe.so
