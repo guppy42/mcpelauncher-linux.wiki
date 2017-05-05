@@ -67,4 +67,4 @@ was a bit more difficult -and I had to demangle it to figure out what was going 
 
 _ZN12StoreFactory12createStoresER23StoreListenerMultistoreP25OculusPlatformMessagePump
 
-TODO: write up on how to change the signature - once you figure that out :P
+Unforunately this was in a comment and not needed
