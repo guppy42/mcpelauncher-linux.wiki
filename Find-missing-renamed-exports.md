@@ -2,9 +2,6 @@ This page is a bit of a mess currently as I am still finding figuring this out, 
 
 ### List all exports currently needed by mcpelauncher-linux
 
-`grep -nR hybris_dlsym\(handle,\ \"_ . | awk -F '"' '{print $2}'`
-
-betteR?
 `grep -nR \"_Z |  awk -F '"' '{print $2}' > ../required_exports.txt`
 
 ( run command in the mcpelauncher-linux source directory )
